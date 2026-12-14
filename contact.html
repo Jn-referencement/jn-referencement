@@ -5,12 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Contactez JN Référencement pour discuter de votre projet web, SEO ou digital.">
+    <meta name="description" content="Contactez JN Référencement pour vos projets de création de sites web, référencement SEO et optimisation digitale.">
 
     <title>Contact | JN Référencement</title>
 
     <link rel="canonical" href="https://jn-referencement.vercel.app/contact.html">
-    
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -18,6 +17,7 @@
 
 <header class="site-header">
     <nav class="navbar">
+
         <a href="index.html" class="logo-link">
             <img src="img/logo-jn.png" alt="JN Référencement" class="header-logo">
         </a>
@@ -32,24 +32,84 @@
             <li><a href="services.html">Services</a></li>
             <li><a href="realisations.html">Réalisations</a></li>
             <li><a href="agence.html">Notre agence</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
+
     </nav>
 </header>
 
-<main>
-    <section class="contact">
+<main class="contact-page">
+
+    <!-- INTRODUCTION -->
+
+    <section class="contact-hero contact-reveal">
+
         <p class="subtitle">CONTACTEZ-NOUS</p>
 
         <h1>Parlons de votre projet.</h1>
 
         <p>
-            Vous souhaitez créer un site web, améliorer votre
-            référencement ou développer votre présence digitale ?
-            Présentez-nous votre projet.
+            Chaque projet commence par une idée.
+            Présentez-nous vos besoins et échangeons ensemble
+            sur les solutions digitales adaptées à vos objectifs.
         </p>
 
-        <div class="contact-form">
+    </section>
+
+    <!-- CONTACT ET FORMULAIRE -->
+
+    <section class="contact-main">
+
+        <div class="contact-info contact-reveal">
+
+            <p class="subtitle">RESTONS EN CONTACT</p>
+
+            <h2>Construisons votre présence digitale.</h2>
+
+            <p>
+                Que vous souhaitiez créer un site web, améliorer
+                votre référencement ou optimiser votre plateforme,
+                nous sommes à votre écoute.
+            </p>
+
+            <div class="contact-info-card">
+                <span>✉</span>
+                <div>
+                    <h3>Adresse e-mail</h3>
+                    <a href="mailto:joshnsiala@gmail.com">
+                        joshnsiala@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <span>⌘</span>
+                <div>
+                    <h3>Nos domaines d'intervention</h3>
+                    <p>Création web, référencement SEO et optimisation digitale.</p>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <span>↗</span>
+                <div>
+                    <h3>Notre engagement</h3>
+                    <p>Une écoute attentive et des solutions adaptées à votre projet.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="contact-form-box contact-reveal">
+
+            <p class="subtitle">VOTRE PROJET</p>
+
+            <h2>Envoyez-nous un message</h2>
+
+            <p>
+                Remplissez le formulaire ci-dessous.
+                Nous prendrons connaissance de votre demande.
+            </p>
 
             <form action="https://formspree.io/f/xeagadko"
                 method="POST" id="contact-form">
@@ -84,14 +144,27 @@
                 </button>
 
             </form>
+
         </div>
 
-        <p>Vous pouvez également nous écrire directement :</p>
-
-        <a href="mailto:joshnsiala@gmail.com">
-            joshnsiala@gmail.com
-        </a>
     </section>
+
+    <!-- DERNIER APPEL À L'ACTION -->
+
+    <section class="contact-bottom contact-reveal">
+
+        <h2>Votre prochain projet commence ici.</h2>
+
+        <p>
+            Faisons du numérique un véritable atout pour votre activité.
+        </p>
+
+        <a href="mailto:joshnsiala@gmail.com" class="main-button">
+            Nous écrire directement
+        </a>
+
+    </section>
+
 </main>
 
 <footer>
@@ -115,9 +188,7 @@
                 <p>Votre assistant digital</p>
             </div>
 
-            <button id="chatbot-close" aria-label="Fermer">
-                ×
-            </button>
+            <button id="chatbot-close" aria-label="Fermer">×</button>
         </div>
 
         <div class="chatbot-messages" id="chatbot-messages">
@@ -147,8 +218,6 @@
 
     </div>
 </div>
-
-<!-- FIN ASSISTANT VIRTUEL -->
 
 <script src="script.js"></script>
 

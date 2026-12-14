@@ -1,19 +1,22 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="google-site-verification" content="tskKSOdxJ_U1YGUSmcjgQ-YthXlfb8MMOSMWbv2hNrI" />
+    <meta name="google-site-verification" content="tskKSOdxJ_U1YGUSmcjgQ-YthXlfb8MMOSMWbv2hNrI">
 
-    <meta name="description" content="JN Référencement vous accompagne dans la création de sites internet, le référencement naturel SEO et l'optimisation web pour développer votre visibilité en ligne.">
+    <meta name="description" content="JN Référencement vous accompagne dans la création de sites web professionnels, le référencement SEO et l'optimisation digitale de votre entreprise.">
 
     <meta name="theme-color" content="#102653">
 
-    <title>Création de sites web et SEO | JN Référencement</title>
+    <meta property="og:title" content="JN Référencement | Création web et SEO">
+    <meta property="og:description" content="Création de sites web, référencement naturel et optimisation digitale pour développer votre présence en ligne.">
+
+    <title>Création de sites web et référencement SEO | JN Référencement</title>
 
     <link rel="canonical" href="https://jn-referencement.vercel.app/">
-
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -22,8 +25,8 @@
 <header class="site-header">
     <nav class="navbar">
 
-        <a href="index.html" class="logo-link">
-            <img src="img/logo-jn.png" alt="JN Référencement - Agence web et SEO" class="header-logo">
+        <a href="index.html" class="logo-link" aria-label="Accueil JN Référencement">
+            <img src="img/logo-jn.png" alt="JN Référencement" class="header-logo">
         </a>
 
         <button class="menu-toggle" id="menu-toggle"
@@ -32,7 +35,7 @@
         </button>
 
         <ul class="nav-links" id="nav-links">
-            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html" aria-current="page">Accueil</a></li>
             <li><a href="services.html">Services</a></li>
             <li><a href="realisations.html">Réalisations</a></li>
             <li><a href="agence.html">Notre agence</a></li>
@@ -49,6 +52,7 @@
 <main>
 
     <!-- ACCUEIL -->
+
     <section class="hero" id="accueil">
 
         <div class="hero-container">
@@ -58,21 +62,27 @@
                 <p class="subtitle">AGENCE WEB & RÉFÉRENCEMENT SEO</p>
 
                 <h1>
-                    Création de sites web
-                    <span>et référencement SEO.</span>
+                    Développez votre présence digitale.
+                    <span>Nous donnons vie à vos projets web.</span>
                 </h1>
 
                 <p class="hero-description">
-                    Nous accompagnons les entreprises dans la création
-                    de sites internet professionnels et leur optimisation SEO.
-                    Notre objectif : renforcer votre présence en ligne,
-                    améliorer votre visibilité sur Google et soutenir
-                    le développement de votre activité.
+                    JN Référencement vous accompagne dans la création
+                    de sites internet professionnels, le référencement
+                    naturel et l'optimisation web. Notre objectif :
+                    vous aider à construire une présence en ligne
+                    efficace et adaptée à votre activité.
                 </p>
 
-                <a href="services.html" class="main-button">
-                    Découvrir nos services →
-                </a>
+                <div class="home-hero-actions">
+                    <a href="contact.html" class="main-button">
+                        Demander un devis →
+                    </a>
+
+                    <a href="services.html" class="home-secondary-link">
+                        Découvrir nos services
+                    </a>
+                </div>
 
             </div>
 
@@ -80,22 +90,22 @@
 
                 <div class="dashboard-top">
                     <div>
-                        <span class="dashboard-label">PERFORMANCE SEO</span>
-                        <h3>Vue d'ensemble</h3>
+                        <span class="dashboard-label">EXPERTISE DIGITALE</span>
+                        <h3>Votre présence en ligne</h3>
                     </div>
 
                     <span class="dashboard-status">
-                        ● Analyse digitale
+                        ● Solutions web
                     </span>
                 </div>
 
                 <div class="dashboard-number">
                     <div>
-                        <span>Visibilité digitale</span>
-                        <h2>SEO</h2>
+                        <span>Nos domaines d'intervention</span>
+                        <h2>WEB & SEO</h2>
                     </div>
 
-                    <span class="growth">↗ Progression</span>
+                    <span class="growth">Votre projet, notre priorité</span>
                 </div>
 
                 <div class="dashboard-chart">
@@ -110,18 +120,18 @@
 
                 <div class="dashboard-bottom">
                     <div>
-                        <span>Référencement</span>
+                        <span>Création</span>
+                        <strong>Sites web</strong>
+                    </div>
+
+                    <div>
+                        <span>Visibilité</span>
                         <strong>SEO</strong>
                     </div>
 
                     <div>
-                        <span>Stratégie</span>
-                        <strong>Digitale</strong>
-                    </div>
-
-                    <div>
-                        <span>Objectif</span>
-                        <strong>Visibilité</strong>
+                        <span>Performance</span>
+                        <strong>Optimisation</strong>
                     </div>
                 </div>
 
@@ -132,48 +142,220 @@
     </section>
 
     <!-- SERVICES -->
+
     <section class="services" id="services">
 
-        <p class="subtitle">NOS SERVICES DIGITAUX</p>
+        <p class="subtitle">NOS EXPERTISES DIGITALES</p>
 
         <h2>Des solutions web pour développer votre activité</h2>
 
         <p>
-            De la création de votre site internet à son référencement
-            naturel, nous proposons des solutions adaptées aux besoins
-            et aux objectifs de votre entreprise.
+            Nous mettons nos compétences au service de votre présence
+            numérique, de la conception de votre site jusqu'à son
+            optimisation pour les moteurs de recherche.
         </p>
 
         <div class="service-grid">
 
             <article class="service-card">
                 <h3>Création de sites web</h3>
+
                 <p>
-                    Création de sites internet modernes, professionnels,
-                    adaptés aux mobiles et conçus pour présenter
-                    efficacement votre entreprise.
+                    Des sites internet modernes, professionnels et adaptés
+                    aux mobiles pour présenter votre entreprise et vos services.
                 </p>
-                <a href="services.html">Découvrir ce service →</a>
+
+                <a href="services.html#creation-site">
+                    Découvrir ce service →
+                </a>
             </article>
 
             <article class="service-card">
                 <h3>Référencement naturel SEO</h3>
+
                 <p>
-                    Optimisation du contenu, des mots-clés et de la
-                    structure de votre site pour améliorer sa visibilité
-                    dans les résultats des moteurs de recherche.
+                    Une optimisation du contenu et de la structure de votre
+                    site pour travailler sa visibilité sur les moteurs de recherche.
                 </p>
-                <a href="services.html">Découvrir ce service →</a>
+
+                <a href="services.html#referencement-seo">
+                    Découvrir ce service →
+                </a>
             </article>
 
             <article class="service-card">
                 <h3>Optimisation web</h3>
+
                 <p>
-                    Amélioration de la vitesse, de la structure technique
-                    et de l'expérience utilisateur pour rendre votre site
-                    plus performant.
+                    Une amélioration des performances, de la structure
+                    technique et de l'expérience de navigation.
                 </p>
-                <a href="services.html">Découvrir ce service →</a>
+
+                <a href="services.html#optimisation-web">
+                    Découvrir ce service →
+                </a>
+            </article>
+
+        </div>
+
+        <a href="services.html" class="main-button">
+            Voir tous nos services →
+        </a>
+
+    </section>
+
+    <!-- POURQUOI NOUS CHOISIR -->
+
+    <section class="home-advantages">
+
+        <p class="subtitle">POURQUOI CHOISIR JN RÉFÉRENCEMENT ?</p>
+
+        <h2>Une approche pensée pour vos objectifs.</h2>
+
+        <p class="home-section-intro">
+            Chaque projet mérite une attention particulière.
+            Nous privilégions des solutions adaptées à vos besoins
+            et à votre activité.
+        </p>
+
+        <div class="home-advantages-grid">
+
+            <article class="home-info-card">
+                <span class="home-card-number">01</span>
+                <h3>Des solutions adaptées</h3>
+                <p>
+                    Votre site et vos outils digitaux sont pensés
+                    selon votre activité et vos objectifs.
+                </p>
+            </article>
+
+            <article class="home-info-card">
+                <span class="home-card-number">02</span>
+                <h3>Une approche SEO</h3>
+                <p>
+                    Nous prenons en compte les bonnes pratiques
+                    de référencement dès la conception de votre site.
+                </p>
+            </article>
+
+            <article class="home-info-card">
+                <span class="home-card-number">03</span>
+                <h3>Un accompagnement direct</h3>
+                <p>
+                    Vous échangez directement avec nous pour suivre
+                    l'évolution et les besoins de votre projet.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- OFFRE ET TARIFS -->
+
+    <section class="home-pricing">
+
+        <p class="subtitle">NOS OFFRES</p>
+
+        <h2>Un projet web adapté à votre budget.</h2>
+
+        <p class="home-section-intro">
+            Vous souhaitez créer votre site internet ?
+            Découvrez notre tarif de départ et parlons ensemble
+            des fonctionnalités dont vous avez besoin.
+        </p>
+
+        <div class="home-price-card">
+
+            <p class="home-price-label">CRÉATION DE SITE VITRINE</p>
+
+            <h3>À partir de</h3>
+
+            <p class="home-price">
+                150 <span>$</span>
+            </p>
+
+            <p>
+                Une première formule pour les entreprises et
+                indépendants qui souhaitent présenter leur activité
+                sur internet.
+            </p>
+
+            <ul>
+                <li>Conception d'un site vitrine</li>
+                <li>Présentation de votre activité et de vos services</li>
+                <li>Adaptation aux mobiles et ordinateurs</li>
+                <li>Structure pensée pour le référencement</li>
+                <li>Échange sur vos besoins avant le projet</li>
+            </ul>
+
+            <p class="home-price-note">
+                Le tarif final dépend du nombre de pages,
+                des fonctionnalités et des besoins du projet.
+            </p>
+
+            <a href="contact.html" class="main-button">
+                Demander mon devis →
+            </a>
+
+        </div>
+
+        <p class="home-custom-offer">
+            Besoin d'un référencement SEO ou d'une optimisation web ?
+            <a href="contact.html">Contactez-nous pour une proposition adaptée.</a>
+        </p>
+
+    </section>
+
+    <!-- MÉTHODE DE TRAVAIL -->
+
+    <section class="home-process">
+
+        <p class="subtitle">NOTRE MÉTHODE DE TRAVAIL</p>
+
+        <h2>De votre idée à la mise en ligne.</h2>
+
+        <p class="home-section-intro">
+            Nous avançons avec vous à chaque étape pour transformer
+            votre besoin en une solution digitale concrète.
+        </p>
+
+        <div class="home-process-grid">
+
+            <article class="home-process-card">
+                <span>01</span>
+                <h3>Échange et analyse</h3>
+                <p>
+                    Nous discutons de votre activité, de vos besoins
+                    et des objectifs de votre projet.
+                </p>
+            </article>
+
+            <article class="home-process-card">
+                <span>02</span>
+                <h3>Conception</h3>
+                <p>
+                    Nous définissons la structure et l'apparence
+                    de votre solution web.
+                </p>
+            </article>
+
+            <article class="home-process-card">
+                <span>03</span>
+                <h3>Développement</h3>
+                <p>
+                    Nous réalisons votre site et travaillons
+                    sur les éléments nécessaires à son fonctionnement.
+                </p>
+            </article>
+
+            <article class="home-process-card">
+                <span>04</span>
+                <h3>Mise en ligne</h3>
+                <p>
+                    Nous préparons la publication du site et
+                    effectuons les vérifications nécessaires.
+                </p>
             </article>
 
         </div>
@@ -181,6 +363,7 @@
     </section>
 
     <!-- OUTILS ET EXPERTISE -->
+
     <section class="tools-section">
 
         <p class="subtitle">ANALYSE ET PERFORMANCE</p>
@@ -240,7 +423,8 @@
 
     </section>
 
-    <!-- EXEMPLES DE PROJETS -->
+    <!-- RÉALISATIONS -->
+
     <section class="realisations" id="realisations">
 
         <p class="subtitle">NOS DOMAINES DE RÉALISATION</p>
@@ -288,13 +472,19 @@
 
         </div>
 
+        <p class="home-portfolio-note">
+            Ces exemples illustrent nos domaines d'intervention.
+            Retrouvez nos concepts de démonstration dans notre portfolio.
+        </p>
+
         <a href="realisations.html" class="main-button">
             Voir nos réalisations →
         </a>
 
     </section>
 
-    <!-- NOTRE AGENCE -->
+    <!-- AGENCE -->
+
     <section class="about" id="agence">
 
         <p class="subtitle">À PROPOS DE JN RÉFÉRENCEMENT</p>
@@ -316,11 +506,12 @@
     </section>
 
     <!-- CONTACT -->
+
     <section class="contact" id="contact">
 
         <p class="subtitle">PARLONS DE VOTRE PROJET</p>
 
-        <h2>Vous avez un projet de site internet ?</h2>
+        <h2>Prêt à développer votre présence en ligne ?</h2>
 
         <p>
             Vous souhaitez créer un site web, améliorer votre référencement
@@ -330,7 +521,7 @@
         </p>
 
         <a href="contact.html" class="main-button">
-            Nous contacter →
+            Demander un devis →
         </a>
 
         <p>joshnsiala@gmail.com</p>
@@ -340,6 +531,7 @@
 </main>
 
 <!-- FOOTER -->
+
 <footer>
     <p>© 2026 JN Référencement. Tous droits réservés.</p>
 </footer>
