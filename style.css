@@ -4089,3 +4089,93 @@ footer {
     object-position: top center;
     border-radius: 10px;
 }
+
+/* =====================================
+   FAQ DÉROULANTE — JN RÉFÉRENCEMENT
+===================================== */
+
+.services-faq .faq-container {
+    max-width: 900px;
+    margin: 35px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.services-faq .faq-item {
+    background: #fff;
+    border: 1px solid #e1e6ef;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: border-color .3s ease, box-shadow .3s ease;
+}
+
+.services-faq .faq-item[open] {
+    border-color: var(--orange);
+    box-shadow: 0 8px 22px rgba(20, 33, 61, .06);
+}
+
+.services-faq .faq-item summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 25px;
+    cursor: pointer;
+    list-style: none;
+    color: var(--navy);
+    font-size: 17px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.services-faq .faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.services-faq .faq-icon {
+    flex-shrink: 0;
+    color: var(--orange);
+    font-size: 25px;
+    font-weight: 400;
+    transition: transform .3s ease;
+}
+
+.services-faq .faq-item[open] .faq-icon {
+    transform: rotate(45deg);
+}
+
+.services-faq .faq-answer {
+    padding: 0 25px 20px;
+    animation: faqReveal .3s ease;
+}
+
+.services-faq .faq-answer p {
+    margin: 0;
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+@keyframes faqReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .services-faq .faq-item summary {
+        padding: 18px;
+        font-size: 15px;
+    }
+
+    .services-faq .faq-answer {
+        padding: 0 18px 18px;
+    }
+}
